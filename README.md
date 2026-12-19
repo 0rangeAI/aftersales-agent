@@ -74,8 +74,3 @@ aftersales-agent/
 ├── ui/             # Streamlit 演示界面
 └── README.md
 ```
-
-## 说明
-
-- 本项目为个人作品集项目，所有业务数据为自拟合成数据。
-- 评测数字均来自 `eval/run_eval.py` 的真实输出。
